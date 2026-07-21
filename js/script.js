@@ -46,6 +46,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.12 });
   revealEls.forEach(el => revealObserver.observe(el));
+  // Show hero immediately on first load
+document.querySelectorAll('.hero [data-reveal]').forEach(el => {
+  el.classList.add('inview');
+});
 
   /* ---------- TIMELINE STEP REVEAL ---------- */
   const steps = document.querySelectorAll('.t-step');
